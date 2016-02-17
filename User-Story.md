@@ -10,4 +10,4 @@ Conversation:
   
 
 Confirmation:  
-Have a button or something related to choose the deck and check to see if any errors occur in the game (for example an 8 or a 9 card shows up in the Spanish deck). 
+Have a button or something related to choose the deck and check to see if any errors occur in the game (for example an 8 or a 9 card shows up in the Spanish deck). Unit tests will be implemented to test the game logic with our new Spanish deck model to ensure that the existing functionality (move, remove, deal) will continue to work. Our current test suite will ensure that our existing American deck functionality will continue to work with our new added changes.
